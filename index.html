@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Tabbed Sections & Dark Mode</title>
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h2 class="logo">My Portfolio</h2>
+
+    <!-- Mobile Menu Button -->
+    <button id="menu-btn" class="menu-btn">☰</button>
+
+    <!-- Navigation Menu -->
+    <nav id="nav" class="nav">
+      <button class="nav-btn" data-section="home">Home</button>
+      <button class="nav-btn" data-section="about">About</button>
+      <button class="nav-btn" data-section="portfolio">Portfolio</button>
+      <button class="nav-btn" data-section="contact">Contact</button>
+    </nav>
+
+    <!-- Dark Mode Toggle -->
+    <button id="theme-btn" class="theme-btn">🌙</button>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <section id="home" class="content-section active">
+      <h2>Welcome to my world 🌍</h2>
+      <img src="assets/pretty.jpeg" alt="profile" class="hero-img">
+      <p>Poet & Visual Artist expressing creativity through words and visuals.</p>
+    </section>
+
+    <section id="about" class="content-section">
+      <h3>About Me</h3>
+      <p>I am a poet and visual artist who creates art that speaks to emotions and culture.</p>
+    </section>
+
+    <section id="portfolio" class="content-section">
+      <h3>Portfolio</h3>
+      <p>Here are some of my works, including poetry and visual artwork.</p>
+    </section>
+
+    <section id="contact" class="content-section">
+      <h3>Contact</h3>
+      <p>Email: barbrah361@gmail.com<br>Phone: +254 726625144</p>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

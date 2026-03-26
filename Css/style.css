@@ -1,0 +1,162 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY DEFAULT */
+body {
+  background-color: #ffffff;
+  color: #111;
+  transition: 0.3s;
+}
+
+/* DARK MODE */
+body.dark {
+  background-color: #111;
+  color: #fff;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #4a90e2;
+  color: white;
+  position: relative;
+}
+
+/* LOGO */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* BUTTONS */
+.menu-btn,
+.theme-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* NAVIGATION MENU */
+.nav {
+  display: none; /* hidden by default */
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 220px;
+  background-color: #4a90e2;
+  border-radius: 8px;
+  padding: 10px;
+  gap: 10px;
+}
+
+/* Each nav button */
+.nav-btn {
+  width: 100%;
+  border: none;
+  padding: 12px 0;
+  border-radius: 5px;
+  background-color: #357ABD;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  color: white;
+}
+
+/* Hover Animation */
+.nav-btn:hover {
+  transform: translateX(10px);
+  background-color: #2a5d9f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Show menu when active */
+.nav.active {
+  display: flex;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* HERO / CONTENT SECTIONS */
+.content-section {
+  display: none;
+  padding: 60px 20px;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.content-section.active {
+  display: block;
+}
+
+.hero-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* DARK MODE ADJUSTMENTS */
+body.dark .header {
+  background-color: #222;
+}
+
+body.dark .nav {
+  background-color: #222;
+}
+
+body.dark .nav-btn {
+  background-color: #444;
+}
+
+body.dark .nav-btn:hover {
+  background-color: #555;
+  box-shadow: 0 4px 8px rgba(255,255,255,0.2);
+}
+
+body.dark .content-section h2,
+body.dark .content-section h3,
+body.dark .content-section p {
+  color: #fff;
+}
+
+/* RESPONSIVE - Desktop */
+@media(min-width: 768px) {
+  .nav {
+    display: flex !important;
+    flex-direction: row;
+    position: static;
+    width: auto;
+    background: none;
+    padding: 0;
+    gap: 15px;
+  }
+  .nav-btn {
+    background-color: transparent;
+  }
+  .nav-btn:hover {
+    transform: translateY(-3px);
+    background-color: rgba(255,255,255,0.1);
+    box-shadow: none;
+  }
+  .menu-btn {
+    display: none;
+  }
+}
