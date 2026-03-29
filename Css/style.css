@@ -1,4 +1,4 @@
-/* RESET */
+
 * {
   margin: 0;
   padding: 0;
@@ -6,37 +6,36 @@
   font-family: Arial, sans-serif;
 }
 
-/* BODY DEFAULT */
+
 body {
   background-color: #ffffff;
   color: #111;
   transition: 0.3s;
 }
 
-/* DARK MODE */
 body.dark {
   background-color: #111;
   color: #fff;
 }
 
-/* HEADER */
+
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 15px 20px;
-  background-color: #4a90e2;
+  background-color:blue;
   color: white;
   position: relative;
 }
 
-/* LOGO */
+
 .logo {
   font-size: 1.5rem;
   font-weight: bold;
 }
 
-/* BUTTONS */
+
 .menu-btn,
 .theme-btn {
   background: none;
@@ -46,9 +45,8 @@ body.dark {
   cursor: pointer;
 }
 
-/* NAVIGATION MENU */
 .nav {
-  display: none; /* hidden by default */
+  display: none; 
   flex-direction: column;
   position: absolute;
   top: 60px;
@@ -60,7 +58,7 @@ body.dark {
   gap: 10px;
 }
 
-/* Each nav button */
+
 .nav-btn {
   width: 100%;
   border: none;
@@ -73,26 +71,25 @@ body.dark {
   color: white;
 }
 
-/* Hover Animation */
+
 .nav-btn:hover {
   transform: translateX(10px);
   background-color: #2a5d9f;
   box-shadow: 0 4px 8px rgba(0,0,0,0.3);
 }
 
-/* Show menu when active */
 .nav.active {
   display: flex;
   animation: fadeIn 0.4s ease-in-out;
 }
 
-/* Fade-in animation */
+
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(-20px);}
   to { opacity: 1; transform: translateY(0);}
 }
 
-/* HERO / CONTENT SECTIONS */
+
 .content-section {
   display: none;
   padding: 60px 20px;
@@ -113,7 +110,6 @@ body.dark {
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
-/* DARK MODE ADJUSTMENTS */
 body.dark .header {
   background-color: #222;
 }
@@ -137,7 +133,6 @@ body.dark .content-section p {
   color: #fff;
 }
 
-/* RESPONSIVE - Desktop */
 @media(min-width: 768px) {
   .nav {
     display: flex !important;

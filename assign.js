@@ -9,7 +9,7 @@ class LRUCache {
     get(key) {
         if (!this.cache.has(key)) return -1;
 
-        // Get the value
+        
         const value = this.cache.get(key);
 
         this.cache.delete(key);
